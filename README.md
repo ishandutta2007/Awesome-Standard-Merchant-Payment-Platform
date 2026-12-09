@@ -44,7 +44,7 @@ The **global merchant payment processing market** is estimated at **$2.5–3.5 t
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | [Hyperswitch (Juspay)](https://github.com/juspay/hyperswitch) | <a href="https://github.com/juspay/hyperswitch/stargazers"><img src="https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white" alt="Stars" /></a> | Fast, modular open-source payment switch and orchestration platform written in Rust unifying 50+ payment processors behind a single API with smart routing. |
 | [Kill Bill](https://github.com/killbill/killbill) | <a href="https://github.com/killbill/killbill/stargazers"><img src="https://img.shields.io/github/stars/killbill/killbill?style=social&color=white" alt="Stars" /></a> | Established open-source subscription billing and payments platform supporting 40+ payment gateway plugins (Stripe, Adyen, Braintree, PayPal), invoicing, and dunning. |
@@ -67,11 +67,11 @@ The **global merchant payment processing market** is estimated at **$2.5–3.5 t
 | [WooCommerce](https://github.com/woocommerce/woocommerce) | <a href="https://github.com/woocommerce/woocommerce/stargazers"><img src="https://img.shields.io/github/stars/woocommerce/woocommerce?style=social&color=white" alt="Stars" /></a> | World's most widely deployed open-source e-commerce plugin supporting hundreds of merchant payment gateways, subscriptions, and in-person POS extensions. |
 | [WallacePOS / LibrePOS / Floreant POS](https://github.com/wallacepos/wallacepos) | <a href="https://github.com/wallacepos/wallacepos/stargazers"><img src="https://img.shields.io/github/stars/wallacepos/wallacepos?style=social&color=white" alt="Stars" /></a> | Open-source Point-of-Sale (POS) systems enabling retail and hospitality merchants to manage registers, receipts, split bills, and card terminal integrations. |
 
-> **Table sorted by GitHub stars (descending)** — Star counts update dynamically via badges.
+> **Table sorted by GitHub_Stars (descending)** — Stars_Counts update dynamically via badges.
 
 ### Additional Strong Open-Source Options 📦
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | [ActiveMerchant](https://github.com/activemerchant/active_merchant) | <a href="https://github.com/activemerchant/active_merchant/stargazers"><img src="https://img.shields.io/github/stars/activemerchant/active_merchant?style=social&color=white" alt="Stars" /></a> | Shopify's classic open-source Ruby abstraction library providing a unified API across dozens of payment gateways. |
 | [Omnipay](https://github.com/omnipay/omnipay) | <a href="https://github.com/omnipay/omnipay/stargazers"><img src="https://img.shields.io/github/stars/omnipay/omnipay?style=social&color=white" alt="Stars" /></a> | Framework-agnostic, multi-gateway payment processing library for PHP applications. |
